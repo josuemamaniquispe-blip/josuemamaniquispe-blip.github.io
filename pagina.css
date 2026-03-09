@@ -1,0 +1,106 @@
+
+body {
+  font-family: 'Roboto', sans-serif;
+  background: #f8f9fa;
+  color: #333;
+  line-height: 1.6;
+}
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+.header {
+  background: #004a80;
+  color: white;
+  padding: 1rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.15);
+}
+.header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo img {
+  height: 50px;
+  width: auto;
+}
+
+.nav ul {
+  display: flex;
+  list-style: none;
+}
+
+.nav a {
+  color: white;
+  text-decoration: none;
+  padding: 0.8rem 1.2rem;
+  font-weight: 500;
+  transition: background 0.3s;
+}
+
+.nav a:hover, .nav a.active {
+  background: rgba(255,255,255,0.15);
+  border-radius: 6px;
+}
+.menu-toggle {
+  display: none;
+  background: none;
+  border: none;
+  color: white;
+  font-size: 1.8rem;
+  cursor: pointer;
+}
+.hero {
+  background: linear-gradient(135deg, #004a80 0%, #0066b3 100%);
+  color: white;
+  padding: 5rem 0 6rem;
+  text-align: center;
+}
+
+.perfil {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3rem;
+  align-items: center;
+  justify-content: center;
+}
+
+.foto img {
+  width: 220px;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 6px solid white;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+}
+
+.datos h1 {
+  font-size: 2.8rem;
+  margin-bottom: 0.5rem;
+}
+
+.datos h2 {
+  font-size: 1.5rem;
+  font-weight: 400;
+  opacity: 0.9;
+}
+
+.matricula {
+  font-size: 1.1rem;
+  margin: 1rem 0;
+  opacity: 0.85;
+}
+
+.descripcion {
+  max-width: 600px;
+  font-size: 1.15rem;
+}
+/* Footer */
+footer {
+  background: #004a80;
+  color: white;
+  text-align: center;}
